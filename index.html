@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>App Store Cart</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="login-container" id="loginPage">
+  <h2>Login</h2>
+  <input type="text" id="username" placeholder="Enter Username">
+  <input type="password" id="password" placeholder="Enter Password">
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- MAIN APP -->
+<div class="app-container" id="appPage">
+  <h2>Welcome, <span id="userDisplay"></span></h2>
+
+  <h3>App List</h3>
+  <div id="appList"></div>
+
+  <h3>Your Cart</h3>
+  <div id="cart"></div>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>

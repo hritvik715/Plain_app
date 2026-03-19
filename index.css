@@ -1,0 +1,52 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+.login-container, .app-container {
+  margin-top: 50px;
+  box-shadow: 35px 45px 65px black;
+  /* border-radius: 9%; */
+}
+
+#appPage {
+  display: none;
+}
+
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 220px;
+}
+
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+  background: #007bff;
+  border: none;
+  color: white;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.app-card {
+  background: white;
+  padding: 15px;
+  margin: 10px;
+  display: inline-block;
+  border-radius: 10px;
+  width: 200px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.cart-item {
+  background: #d4edda;
+  margin: 5px;
+  padding: 10px;
+  border-radius: 5px;
+}

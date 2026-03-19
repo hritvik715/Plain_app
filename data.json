@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Instagram", "price": 0 },
+  { "id": 2, "name": "Spotify", "price": 99 },
+  { "id": 3, "name": "Netflix", "price": 199 },
+  { "id": 4, "name": "YouTube Premium", "price": 129 },
+  { "id": 5, "name": "Amazon Prime", "price": 149 }
+]
